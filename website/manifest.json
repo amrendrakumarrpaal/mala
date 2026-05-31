@@ -1,0 +1,92 @@
+{
+    "name": "माला जाप ट्रैकर - आध्यात्मिक जाप काउंटर",
+    "short_name": "माला जाप",
+    "description": "एक सुंदर आध्यात्मिक ऐप्लिकेशन जो आपकी दैनिक माला जाप को ट्रैक करता है।",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "theme_color": "#D4AF37",
+    "background_color": "#FFFFFF",
+    "orientation": "portrait-primary",
+    "lang": "hi-IN",
+    "dir": "ltr",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23D4AF37' width='192' height='192'/%3E%3Ctext x='96' y='140' font-size='120' text-anchor='middle' fill='%23FFF' font-weight='bold'%3Eॐ%3C/text%3E%3C/svg%3E",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect fill='%23D4AF37' width='512' height='512'/%3E%3Ctext x='256' y='380' font-size='320' text-anchor='middle' fill='%23FFF' font-weight='bold'%3Eॐ%3C/text%3E%3C/svg%3E",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect fill='%23D4AF37' width='180' height='180' rx='40'/%3E%3Ctext x='90' y='130' font-size='100' text-anchor='middle' fill='%23FFF' font-weight='bold'%3Eॐ%3C/text%3E%3C/svg%3E",
+            "sizes": "180x180",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ],
+    "categories": [
+        "productivity",
+        "lifestyle"
+    ],
+    "screenshots": [
+        {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'%3E%3Crect fill='%23FFF8F0' width='540' height='720'/%3E%3Crect fill='%23D4AF37' width='540' height='120' opacity='0.1'/%3E%3Ctext x='270' y='400' font-size='80' text-anchor='middle' fill='%23D4AF37'%3E📿%3C/text%3E%3Ctext x='270' y='500' font-size='40' text-anchor='middle' fill='%23333'%3Eमाला जाप ट्रैकर%3C/text%3E%3C/svg%3E",
+            "sizes": "540x720",
+            "type": "image/svg+xml",
+            "form_factor": "narrow"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "माला जाप शुरू करें",
+            "short_name": "जाप करें",
+            "description": "तुरंत माला जाप शुरू करें",
+            "url": "/?tab=counter",
+            "icons": [
+                {
+                    "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23D4AF37' width='192' height='192'/%3E%3Ctext x='96' y='140' font-size='100' text-anchor='middle' fill='%23FFF'%3E📿%3C/text%3E%3C/svg%3E",
+                    "sizes": "192x192",
+                    "type": "image/svg+xml"
+                }
+            ]
+        },
+        {
+            "name": "आंकड़े देखें",
+            "short_name": "आंकड़े",
+            "description": "अपने आंकड़े देखें",
+            "url": "/?tab=stats",
+            "icons": [
+                {
+                    "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23D4AF37' width='192' height='192'/%3E%3Ctext x='96' y='140' font-size='100' text-anchor='middle' fill='%23FFF'%3E📊%3C/text%3E%3C/svg%3E",
+                    "sizes": "192x192",
+                    "type": "image/svg+xml"
+                }
+            ]
+        }
+    ],
+    "share_target": {
+        "action": "/share",
+        "method": "POST",
+        "enctype": "multipart/form-data",
+        "params": {
+            "title": "title",
+            "text": "text",
+            "url": "url"
+        }
+    },
+    "protocol_handlers": [
+        {
+            "protocol": "web+mala",
+            "url": "/?url=%s"
+        }
+    ],
+    "note_taking": {
+        "new_note_url": "/?action=new-note"
+    }
+}

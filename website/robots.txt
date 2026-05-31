@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /home.html
+Allow: /about.html
+Allow: /contact.html
+Allow: /faq.html
+Allow: /support.html
+Allow: /privacy.html
+Allow: /terms.html
+Allow: /disclaimer.html
+Allow: /cookie-policy.html
+
+Disallow: /js/
+Disallow: /css/
+Disallow: /*.json
+Disallow: /*.pdf
+
+Crawl-delay: 1
+Request-rate: 1/10s
+
+Sitemap:https://mala.adometa.in/sitemap.xml
+Host: https://mala.adometa.in
